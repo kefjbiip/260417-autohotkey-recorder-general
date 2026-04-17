@@ -1,0 +1,41 @@
+{
+    "files.trimFinalNewlines": true,
+    "github.copilot.chat.agent.autoApproveTerminalCommands.enabled": true,
+    "github.copilot.chat.agent.autoApproveTerminalCommands.patterns": [
+        "./dev/dev_tools/check*",
+        "./dev/dev_tools/sprint-complete*",
+        "./dev/dev_tools/version-bump*",
+        "npm run lint*",
+        "npm run test*",
+        "npm run typecheck*",
+        "npm run build*",
+        "pnpm run lint*",
+        "pnpm run test*",
+        "pnpm run typecheck*",
+        "pnpm run build*",
+        "yarn lint*",
+        "yarn test*",
+        "yarn typecheck*",
+        "yarn build*",
+        "bun run lint*",
+        "bun run test*",
+        "bun run typecheck*",
+        "bun run build*",
+        "npx tsc --noEmit.*",
+        "node scripts/ask-user.js*",
+        "pytest.*",
+        "python -m pytest.*",
+        "go test ./...",
+        "cargo (check|test|build|clippy).*",
+        "dotnet (build|test|restore).*",
+        "ruff check.*",
+        "mypy.*"
+    ],
+    "github.copilot.chat.codeGeneration.instructions": [
+        { "file": ".github/copilot-instructions.md" },
+        { "file": ".github/AGENT_OVERVIEW.md" },
+        { "file": ".github/reinforcement-01-terminal-only.md" },
+        { "file": ".github/reinforcement-02-checklist.md" },
+        { "file": ".github/reinforcement-03-final-anchor.md" }
+    ]
+}

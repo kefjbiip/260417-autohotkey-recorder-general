@@ -1,0 +1,39 @@
+# Agent ephemeral files
+dev/temp/*
+!dev/temp/.gitkeep
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+bin/
+obj/
+.gradle/
+build/
+dist/
+out/
+
+# IDE
+.idea/
+*.suo
+*.user
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
